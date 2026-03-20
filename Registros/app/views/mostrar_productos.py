@@ -73,7 +73,6 @@ def products_view(page: ft.Page) -> ft.Control:
         tabla.rows = nuevas_filas
         page.update()
 
-    # --- CAMBIO AQUÍ: Usamos el nombre del icono como string para evitar errores de atributo ---
     btn_nuevo = ft.ElevatedButton(
         "Nuevo Registro", 
         icon="add",  # Usar el string "add" es la forma más compatible en Flet
@@ -93,5 +92,4 @@ def products_view(page: ft.Page) -> ft.Control:
             ft.Container(content=tabla)
         ]
     )
-
     return contenido
